@@ -1,0 +1,6 @@
+# Ambiente local: recriado a partir das instruções do README.
+.venv/
+
+# Arquivos gerados pelo Python.
+__pycache__/
+*.py[cod]
